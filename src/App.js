@@ -23,6 +23,7 @@ class App extends Component {
       ],
     };
   }
+
   getReadContent() {
     var i = 0;
     while (i < this.state.contents.length) {
@@ -94,6 +95,9 @@ class App extends Component {
   }
   render() {
     console.log("App render");
+
+    console.log("say hello");
+
     return (
       <div className="App">
         <Subject
